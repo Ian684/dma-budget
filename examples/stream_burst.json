@@ -1,0 +1,15 @@
+{
+  "name": "short_burst_unaligned",
+  "total_bytes": 262144,
+  "output_bytes": 65536,
+  "tile_bytes": 32768,
+  "burst_len": 8,
+  "data_width_bits": 64,
+  "hp_ports_used": 1,
+  "fmax_mhz": 100.0,
+  "compute_ms_per_tile": 0.02,
+  "double_buffer": false,
+  "scatter_gather": true,
+  "base_addr": "0x10000FD0",
+  "cache_flush": true
+}

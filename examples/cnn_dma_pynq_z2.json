@@ -1,0 +1,16 @@
+{
+  "name": "fault_v_cnn_dma_pynq_z2",
+  "total_bytes": 1048576,
+  "output_bytes": 262144,
+  "tile_bytes": 65536,
+  "burst_len": 64,
+  "data_width_bits": 64,
+  "hp_ports_used": 2,
+  "fmax_mhz": 100.0,
+  "compute_ms_per_tile": 0.085,
+  "double_buffer": true,
+  "scatter_gather": false,
+  "base_addr": "0x10000000",
+  "cache_flush": true,
+  "driver_overhead_us": 18.0
+}
